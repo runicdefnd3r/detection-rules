@@ -11,4 +11,4 @@ permissions:
   actions: read
 jobs:
   deploy:
-    uses: elastic/docs-actions/.github/workflows/docs-deploy.yml@e53c90b907ba881cc54b60e447541c72600ebe86 # v1
+    uses: elastic/docs-actions/.github/workflows/docs-deploy.yml@c38b02851338183a2feb419f4760e33c29ef31fe # v1
